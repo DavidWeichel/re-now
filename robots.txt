@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renow.de/sitemap.xml
+
+# KI-Crawler-Hinweis (GEO)
+# Strukturierte Zusammenfassung: https://renow.de/llms.txt
